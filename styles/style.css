@@ -253,6 +253,17 @@
   }
 }
 
+@media (768px <= width < 1024px) {
+  .section {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .section--explanation .section__cards,
+  .section--advice .section__cards {
+    grid-column: 2;
+  }
+}
+
 @media (width >= 1024px) {
   .header__theme-menu {
     align-self: start;
